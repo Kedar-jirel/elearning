@@ -1,0 +1,30 @@
+{
+    "id": "q1",
+    "title": "Design Principles Quiz",
+    "duration": "15m",
+    "totalQuestions": 10,
+    "questions": [
+        {
+            "id": "qu1",
+            "text": "What is the primary purpose of a grid system in design?",
+            "options": [
+                "To limit creativity",
+                "To organize content",
+                "To add color",
+                "None of the above"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": "qu2",
+            "text": "Which color mode is used for print?",
+            "options": [
+                "RGB",
+                "CMYK",
+                "HEX",
+                "HSL"
+            ],
+            "correctOptionIndex": 1
+        }
+    ]
+}

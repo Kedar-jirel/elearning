@@ -1,0 +1,36 @@
+{
+    "id": "1",
+    "title": "Graphic Design Foundations",
+    "description": "Learn the fundamental principles of graphic design, including layout, typography, and color theory.",
+    "instructor": {
+        "id": "i1",
+        "name": "Ariel Lustre",
+        "avatarUrl": "https://i.pravatar.cc/150?img=32",
+        "bio": "Senior Designer at TechCorp"
+    },
+    "rating": 4.8,
+    "enrolledCount": 1250,
+    "lessons": [
+        {
+            "id": "l1",
+            "title": "Introduction to Graphic Design",
+            "duration": "10m",
+            "isCompleted": true
+        },
+        {
+            "id": "l2",
+            "title": "Understanding Typography",
+            "duration": "25m",
+            "isCompleted": false
+        }
+    ],
+    "reviews": [
+        {
+            "id": "r1",
+            "userName": "Jane Doe",
+            "userAvatarUrl": "https://i.pravatar.cc/150?img=5",
+            "rating": 5,
+            "comment": "Great course! Very comprehensive."
+        }
+    ]
+}

@@ -1,0 +1,9 @@
+{
+    "id": "u1",
+    "name": "Alex Johnson",
+    "email": "alex.johnson@example.com",
+    "avatarUrl": "https://i.pravatar.cc/150?img=11",
+    "role": "Learner",
+    "bio": "Passionate learner and design enthusiast.",
+    "joinedDate": "2024-01-15"
+}

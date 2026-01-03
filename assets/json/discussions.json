@@ -1,0 +1,21 @@
+[
+    {
+        "id": "t1",
+        "userId": "u2",
+        "userName": "Sarah Smith",
+        "userAvatarUrl": "https://i.pravatar.cc/150?img=5",
+        "content": "Can someone explain the difference between padding and margin?",
+        "timestamp": "2024-05-20T10:30:00Z",
+        "replies": [
+            {
+                "id": "r1",
+                "userId": "u1",
+                "userName": "Alex Johnson",
+                "userAvatarUrl": "https://i.pravatar.cc/150?img=11",
+                "content": "Padding is internal spacing, margin is external spacing.",
+                "timestamp": "2024-05-20T11:00:00Z",
+                "replies": []
+            }
+        ]
+    }
+]

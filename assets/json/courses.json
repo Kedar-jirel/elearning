@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "title": "Graphic Design Foundations",
+    "instructor": "Ariel Lustre",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1626785774573-4b799314346d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+    "rating": 4.8,
+    "duration": "12h 30m",
+    "category": "Design",
+    "price": 49.99
+  },
+  {
+    "id": "2",
+    "title": "Wireframing & Prototyping",
+    "instructor": "Kathryn Murphy",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1587440871875-191322ee64b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+    "rating": 4.9,
+    "duration": "8h 15m",
+    "category": "Design",
+    "price": 39.99
+  },
+  {
+    "id": "3",
+    "title": "Flutter for Beginners",
+    "instructor": "John Doe",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+    "rating": 4.7,
+    "duration": "20h 00m",
+    "category": "Development",
+    "price": 59.99
+  }
+]

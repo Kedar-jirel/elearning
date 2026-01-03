@@ -1,0 +1,16 @@
+[
+    {
+        "id": "n1",
+        "title": "New Course Available",
+        "message": "Check out the new Advanced Flutter course.",
+        "isRead": false,
+        "timestamp": "2024-05-20T10:00:00Z"
+    },
+    {
+        "id": "n2",
+        "title": "Assignment Graded",
+        "message": "Your design assignment has been graded.",
+        "isRead": true,
+        "timestamp": "2024-05-19T14:30:00Z"
+    }
+]
